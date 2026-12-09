@@ -8,7 +8,7 @@
 ---
 
 
-## 2. Phase II Reflection (White-Box Model Internals)
+## Reflection (White-Box Model Internals)
 
 ### Strengths of GenAI Assistance
 1. **Accelerated Multi-Technique Implementation:** Writing PyTorch forward/backward hooks for Grad-CAM alongside cosine $15$-NN and PCA+t-SNE projections across 40,000 samples took minutes rather than hours, leaving more time to test targeted hypotheses (`Coat → Pullover` and `Trouser → Dress`) and build an interactive `ipywidgets` drill-down dashboard.
