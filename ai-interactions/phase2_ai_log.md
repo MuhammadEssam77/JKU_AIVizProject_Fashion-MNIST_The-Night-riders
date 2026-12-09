@@ -1,6 +1,14 @@
 # Phase II — GenAI Interaction Record (AI-Aided Pair)
 
-* **Phase II AI-Aided Pair:** [First Last Name 1] (`[Student ID 1]`), [First Last Name 2] (`[Student ID 2]`)
+* **Phase II AI-Aided Pair:**
+
+| First and last name | Student ID |
+|---|---|
+| Hassan Gasser | K12455990 |
+| Mohamed Abouelnasr | K12453145 |
+---
+
+
 * **Model & Dataset:** `tsilva/fashion-mnist-classifier-cnn` evaluated on Fashion-MNIST test set ($N = 10,000$)
 * **GenAI Tool Used:** Google Gemini
 
