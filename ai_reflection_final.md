@@ -25,8 +25,3 @@
 * **Invest Saved Time in Interactivity:** Use GenAI's coding speed to build interactive filtering dashboards (`ipywidgets`) that let the team audit individual edge cases (e.g., high-confidence failures vs. survived outliers).
 
 ---
-
-## Role-Switch Synthesis: AI-Aided vs. Human-Only Pairs
-* **Breadth & Interaction vs. Focused Deep-Dive:** *(Compare how the AI-aided pair covered broader multi-technique views and interactive widgets while the human-only pair approached their analysis.)*
-* **Speed vs. Verification Overhead:** *(Note where GenAI saved implementation time vs. where debugging chart layouts, widget state, and H2 annotations required careful human verification.)*
-* **Confidence in Conclusions:** *(Explain how combining Phase I behavioral patterns with Phase II white-box evidence—256-D $k$-NN flips + Grad-CAM heatmaps—increased confidence in why specific classes collapse.)*
