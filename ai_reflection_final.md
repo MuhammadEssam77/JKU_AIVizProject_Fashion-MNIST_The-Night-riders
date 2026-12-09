@@ -1,8 +1,10 @@
 # Final Reflection on Generative AI Usage (AI4Vis)
+**AI-aided pair**
 
-* **Phase I AI-Aided Pair:** [Phase I Member 1 First Last] (`[Student ID]`), [Phase I Member 2 First Last] (`[Student ID]`)
-* **Phase II AI-Aided Pair:** [Phase II Member 1 First Last] (`[Student ID]`), [Phase II Member 2 First Last] (`[Student ID]`)
-
+| First and last name | Student ID |
+|---|---|
+| Hassan Gasser | K12453150 |
+| Mohamed Abouelnasr | K12438432 |
 ---
 
 ## 1. Phase I Summary (Black-Box Behavioral Analysis)
