@@ -1,4 +1,4 @@
-# Final Reflection on Generative AI Usage (AI4Vis)
+# Phase II Reflection (Opening the Black-Box of the Model)
 **AI-aided pair**
 
 | First and last name | Student ID |
@@ -7,10 +7,6 @@
 | Mohamed Abouelnasr | K12453145 |
 ---
 
-## 1. Phase I Summary (Black-Box Behavioral Analysis)
-*(Paste or briefly summarize your key lessons from `ai_reflection_midpoint.md` here—e.g., how GenAI helped rapidly prototype corruption sweeps and confusion matrices, and what manual verification was required.)*
-
----
 
 ## 2. Phase II Reflection (White-Box Model Internals)
 
